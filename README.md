@@ -12,6 +12,10 @@
 
 <img src="docs/screenshots/products.png" alt="Products page with search, CSV upload and a profit column for each product" width="900">
 
+<br>
+
+<img src="docs/screenshots/dashboard.png" alt="Dashboard with revenue, profit, stock alerts and top profit products" width="900">
+
 </div>
 
 ## Features
